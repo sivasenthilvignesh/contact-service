@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  config:
+    import: optional:file:./application-secrets.yml
+  application:
+    name: contact-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/seacode_db
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
